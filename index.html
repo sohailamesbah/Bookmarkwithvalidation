@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Bookmark</title>
+    <meta http-equiv="Content-Type" content="text/html;charset=UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=PT+Sans+Caption:wght@400;700&family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Pacifico&family=Righteous&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+
+    <link rel="stylesheet" href="./css/all.min.css" />
+
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    
+
+
+
+<div class="container">
+    <h1>Bookmarker</h1>
+
+
+  
+<section>
+
+<div class="title">
+      <i class="fa-solid fa-bookmark"></i> Bookmark your favorite sites <i class="fa-solid fa-bookmark"></i>
+    </div>
+
+    <div class="form">
+      <form>
+        <div class="mb-3">
+          <label for="siteName" class="form-label fw-bold"><i class="fa-solid fa-save"></i> Site Name</label>
+          <input oninput="productValidation(productRegex.nameRegex, this)" type="text" class="form-control" id="siteName" placeholder="Bookmark Name">
+        </div>
+
+        <div class="mb-3">
+          <label for="siteUrl" class="form-label fw-bold"><i class="fa-solid fa-link"></i> Site URL</label>
+          <input oninput="productValidation(productRegex.urlRegex, this)"  type="url" class="form-control" id="siteUrl" placeholder="Website URL">
+        </div>
+      </form>
+
+      <div class="text-center">
+  <button onclick="addProducts()" type="buuton" class="btn submit-btn px-5 ">Submit</button>
+  </div>
+    </div>
+
+</section>
+
+
+
+  
+      <table class="table text-center align-middle bg-light mt-4">
+        <thead>
+          <tr>
+        <th>Index</th>
+        <th>Website Name</th>
+        <th>Visit</th>
+        <th>Delete</th>
+      </tr>
+        </thead>
+
+
+        <tbody id="tableBody">
+          <!-- Table rows go here -->
+        </tbody>
+      </table>
+
+  
+
+ <div class="box" id="validationModal" > 
+
+  <header>
+    <div class="dots mt-3 ms-3">
+    <span class="dot red"></span>
+    <span class="dot yellow"></span>
+    <span class="dot green"></span>
+  </div>
+
+    <button class="fs-2 " onclick="closeModal()">x</button>
+
+  </header>
+
+
+    <div class="tittle">
+      <p class="fw-bolder mt-5 ms-3">Site Name or Url is not valid, Please follow the <br/> rules below :
+    </p>
+    <ul>
+        <li>  <div class="circle">
+          <i class="fa-solid fa-arrow-right me-2"></i>
+        </div> Site name must contain at least 3 characters</li>
+        <li><div class="circle"><i class="fa-solid fa-arrow-right me-2 mt-0"></i></div> Site URL must be a valid one</li>
+    </ul>
+    </div>
+
+
+</div> 
+
+
+
+
+
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="./js/main.js"></script>
+  </body>
+</html>
